@@ -1,0 +1,25 @@
+{
+  "entries": [
+    {
+      "name": "PowerShell",
+      "command": "pwsh",
+      "args": [],
+      "description": "Open a new PowerShell session",
+      "workingDirectory": ""
+    },
+    {
+      "name": "List Files",
+      "command": "pwsh",
+      "args": ["-NoExit", "-Command", "Get-ChildItem"],
+      "description": "List files in the current directory",
+      "workingDirectory": ""
+    },
+    {
+      "name": "System Info",
+      "command": "pwsh",
+      "args": ["-NoExit", "-Command", "Get-ComputerInfo | Select-Object CsName, OsName, OsVersion"],
+      "description": "Show system information",
+      "workingDirectory": ""
+    }
+  ]
+}
