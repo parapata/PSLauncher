@@ -1,0 +1,70 @@
+{
+  "title": "ランチャー",
+  "items": [
+    {
+      "label": "エディタ",
+      "description": "テキストエディタのメニューを開きます",
+      "scriptfile": "",
+      "command": "",
+      "submenu": {
+        "title": "エディタ",
+        "items": [
+          {
+            "label": "メモ帳",
+            "description": "メモ帳（notepad.exe）を起動します",
+            "scriptfile": "",
+            "command": "notepad.exe"
+          },
+          {
+            "label": "VS Code",
+            "description": "Visual Studio Code を起動します",
+            "scriptfile": "",
+            "command": "code"
+          }
+        ]
+      }
+    },
+    {
+      "label": "エクスプローラー",
+      "description": "エクスプローラーでカレントフォルダを開きます",
+      "scriptfile": "",
+      "command": "explorer.exe ."
+    },
+    {
+      "label": "サンプルスクリプト",
+      "description": "Sample.ps1 を実行します",
+      "scriptfile": ".\\scripts\\Sample.ps1",
+      "command": ""
+    },
+    {
+      "label": "コントロールパネル",
+      "description": "コントロールパネルを開きます",
+      "scriptfile": "",
+      "command": "control.exe"
+    },
+    {
+      "label": "タスクマネージャー",
+      "description": "タスクマネージャーを開きます",
+      "scriptfile": "",
+      "command": "taskmgr.exe"
+    },
+    {
+      "label": "電卓",
+      "description": "電卓アプリを起動します",
+      "scriptfile": "",
+      "command": "calc.exe"
+    },
+    {
+      "label": "ペイント",
+      "description": "ペイントアプリを起動します",
+      "scriptfile": "",
+      "command": "mspaint.exe"
+    },
+    {
+      "label": "コマンドプロンプト",
+      "description": "コマンドプロンプトを開きます",
+      "scriptfile": "",
+      "command": "cmd.exe"
+    }
+  ]
+}
